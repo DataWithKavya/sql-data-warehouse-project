@@ -1,3 +1,16 @@
+# Data Warehouse and Analytics Project
+
+Welcome to the **Data warehouse and Analytics project** repository! 🚀
+
+This project focuses on designing and implementing an end-to-end Data Warehouse and Analytics solution using Microsoft SQL Server.
+
+The objective is to build a centralized data warehouse by integrating sales data from ERP and CRM source systems, performing data transformation and data quality checks, and preparing structured data for analytical reporting.
+
+This project demonstrates practical implementation of data engineering concepts, including data integration, ETL processes, data modeling, and analytical data processing.
+
+---
+
+
 ## 🚀 Project Requirements
 
 ### Building the Data Warehouse (Data Engineering)
